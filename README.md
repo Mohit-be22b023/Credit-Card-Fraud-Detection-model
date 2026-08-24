@@ -229,17 +229,7 @@ cd credit-card-fraud-detection
 pip install -r requirements.txt
 ```
 
-Download the dataset from [Kaggle](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) and place `creditcard.csv` in the project root, then set the path in notebook 01:
-
-```python
-DATA_PATH = "creditcard.csv"   # also accepts the Kaggle .zip
-```
-
-Run notebooks `01` → `11` in order, in the same kernel.
-
-**Runtime:** roughly 30–90 minutes, dominated by notebook 05 (training 8 models, ~10–25 min) and notebook 07 (`RandomizedSearchCV`, ~15–45 min). For a fast first pass, set `N_ITER = 10` in notebook 07.
-
----
+Download the dataset from [Kaggle](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) 
 
 ## Tech Stack
 
