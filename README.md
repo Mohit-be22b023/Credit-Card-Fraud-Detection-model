@@ -1,7 +1,5 @@
 # Credit-Card-Fraud-Detection-model
 
-# Credit Card Fraud Detection
-
 End-to-end machine learning pipeline for detecting fraudulent credit card transactions in a severely imbalanced dataset (**0.168% fraud**), built with a strict focus on preventing data leakage and on evaluation metrics that survive extreme class imbalance.
 
 **Final model:** XGBoost + SMOTE — **PR-AUC 0.8255**, **ROC-AUC 0.9631**, **F1 0.8462** on a held-out test set touched exactly once.
